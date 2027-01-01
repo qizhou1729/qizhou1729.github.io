@@ -9,7 +9,7 @@ redirect_from:
 
 About me
 ------
-I am currently a third-year Ph.D. candidate (combined master and doctoral) in the [School of Mathematical Sciences](https://math.sjtu.edu.cn/Default/index) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), where I conduct research in computational mathematics advised by [Prof. Zhenli Xu](https://math.sjtu.edu.cn/faculty/xuzl/). I also received my major B.S. in Mathematics and Applied Mathematics (Wen-Tsun Wu’s class) and minor B.E. in Computer Science and Technology from Shanghai Jiao Tong University. More information can be found on my [Curriculum Vitae](../assets/CV.pdf) and [The HPC-Lab](https://www.x-mol.com/groups/HPC_Lab). （Updated on Dec. 1st, 2026）
+I am currently a third-year Ph.D. candidate (combined master and doctoral) in the [School of Mathematical Sciences](https://math.sjtu.edu.cn/Default/index) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), where I conduct research in computational mathematics advised by [Prof. Zhenli Xu](https://math.sjtu.edu.cn/faculty/xuzl/). I also received my major B.S. in Mathematics and Applied Mathematics (Wen-Tsun Wu’s class) and minor B.E. in Computer Science and Technology from Shanghai Jiao Tong University. More information can be found on my [Curriculum Vitae](../assets/CV.pdf) and [The HPC-Lab](https://www.x-mol.com/groups/HPC_Lab). （Updated on Jan. 1st, 2027）
 
 
 Updates and News
@@ -20,7 +20,7 @@ I’m now planing to co-organize a mini-symposia at **the 11th International Con
 Positions
 ------
 1. May 2025--Aug. 2025, Intern Research Associate, CCM, Flatiron Institute, Simons Foundation (Mentor: [Shidong Jiang](https://www.simonsfoundation.org/people/shidong-jiang/) and [Jiuyang Liang](https://liangjiuyang.github.io)).
-2. Jun. 2026--Dec. 2026, Visiting Ph.D. Student, Department of Mathematics, KTH Royal Institute of Technology (Mentor: [Anna-Karin Tornberg](https://www.kth.se/profile/akto)). Also feel free to contact me at my KTH email during this period! Email: qizhou2@kth.se
+2. Jun. 2026--Dec. 2026, Visiting Ph.D. Student, Department of Mathematics, KTH Royal Institute of Technology (Mentor: [Anna-Karin Tornberg](https://www.kth.se/profile/akto)).
 
 
 Research Interests
@@ -37,7 +37,7 @@ Funds & Projects
 
 Publications
 ------
-1. **Q. Zhou**, Y. Guo, J. Zhong, S.-H. Bo, T. Zhao and Z. Xu, [RBMD 2.0: Random batch molecular dynamics package for large-scale simulations on multi-GPU architectures](https://arxiv.org/abs/2609.02694), *J. Chem. Phys.*, in press.
+1. **Q. Zhou**, Y. Guo, J. Zhong, S.-H. Bo, T. Zhao and Z. Xu, [RBMD 2.0: Random batch molecular dynamics package for large-scale simulations on multi-GPU architectures](https://arxiv.org/abs/2609.02694), *J. Chem. Phys.*, 165 (24) (2026), 244121.
 2. Y. Tu, H. Tian, L. Shi, **Q. Zhou** and Q. Zhang, SchulzNN: A neural network-based matrix inversion solver inspired by Schulz iteration, *AAAI 2027 (The Forty-First AAAI Conference on Artificial Intelligence)*, accepted.
 3. T. Wu<sup>#</sup>, **Q. Zhou<sup>#</sup>**, H. Zheng, H. Xie and Z. Xu, [Spectral convergence of sum-of-Gaussians tensor neural networks for many-electron Schrödinger equation](https://pubs.aip.org/aip/jcp/article/164/24/244103/3395937/Spectral-convergence-of-sum-of-Gaussians-tensor), *J. Chem. Phys.*, 164 (24) (2026), 244103.  **Special topic "Machine Learning for Electronic Structure"**. [A report by SOG AI Co. Ltd.](https://mp.weixin.qq.com/s/55WF6cJQOIl8BEIWELGvAA).
 4. (Alphabetic order) X. Gao, S. Jiang, J. Liang and **Q. Zhou<sup>\*</sup>**, [An O(log N) Monte Carlo method for periodic Coulomb systems](https://epubs.siam.org/doi/full/10.1137/26M1841938), *SIAM J. Sci. Comput.*, 48 (5) (2026), A3182-A3207.
